@@ -198,6 +198,7 @@ const FILTERS = [
   ['d2', '2 digit', i => nd(i) === 2],
   ['d3', '3 digit', i => nd(i) === 3],
   ['d4', '4 digit', i => nd(i) === 4],
+  ['kl', 'Klasik', i => (i.p.match(/[A-Z]/gi) || []).length <= 2],
 ];
 const JENIS = {slip: 'Unregistered plate', voc: 'VOC', motor: 'Siap motor'};
 let items = [], f = 'all', shown = 48, sortBy = 'num';
