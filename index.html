@@ -191,6 +191,8 @@ const $ = id => document.getElementById(id);
 document.querySelectorAll('[data-wa]').forEach(a => a.href = wa('Salam Faizz, saya nak tanya pasal nombor plate (dari mfaizzplate.com).'));
 $('yr').textContent = new Date().getFullYear();
 
+// Kategori Nama: plat yang dibaca sebagai nama (tambah di sini)
+const NAMA = ['QF412','QF4155','QF4124','NEN4444','NEN4'];
 const nd = i => (i.p.match(/\d/g) || []).length;
 const FILTERS = [
   ['all', 'Semua', () => true],
@@ -199,6 +201,7 @@ const FILTERS = [
   ['d3', '3 digit', i => nd(i) === 3],
   ['d4', '4 digit', i => nd(i) === 4],
   ['kl', 'Klasik', i => (i.p.match(/[A-Z]/gi) || []).length <= 2],
+  ['nm', 'Nama', i => NAMA.includes(i.p.toUpperCase().replace(/\s+/g, ''))],
 ];
 const JENIS = {slip: 'Unregistered plate', voc: 'VOC', motor: 'Siap motor'};
 let items = [], f = 'all', shown = 48, sortBy = 'num';
