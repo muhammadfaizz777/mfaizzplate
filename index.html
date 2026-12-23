@@ -50,12 +50,15 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 nav .btn{min-height:42px;padding:0 16px 0 13px;gap:7px;box-shadow:0 0 0 0 rgba(37,211,102,.5);animation:wa 2.4s ease-out infinite}
 @keyframes wa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 10px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 .wa-ic{flex:none}
-@media(max-width:760px){.links{display:none}nav .btn{margin-left:auto}}
-@media(max-width:380px){.brand{font-size:19px;gap:8px}.brand img{width:40px;height:40px}nav .btn{padding:0 12px 0 10px;font-size:15px;gap:5px}}
+.mlink{display:none}
+@media(max-width:760px){.links{display:none}nav .wrap{gap:10px}.brand{font-size:19px;gap:8px}.brand img{width:40px;height:40px}.mlink{display:inline-flex;align-items:center;min-height:36px;margin-left:auto;padding:0 12px;border:1px solid rgba(246,196,22,.7);border-radius:999px;color:#f3e7b5;font:600 14px/1 Barlow,sans-serif;text-decoration:none;white-space:nowrap}nav .btn{min-height:38px;padding:0 11px 0 9px;font-size:14px;gap:5px}nav .btn .wa-ic{width:17px;height:17px}}
+@media(max-width:420px){.brand{font-size:18px;gap:7px}.brand img{width:38px;height:38px}.mlink{font-size:13px;padding:0 10px}nav .btn{width:40px;min-height:40px;padding:0;justify-content:center;border-radius:50%;font-size:0;gap:0}nav .btn .wa-ic{width:22px;height:22px}}
+@media(max-width:350px){.brand{font-size:0}}
 </style>
 <nav><div class="wrap">
   <a class="brand" href="#top"><img src="icon.png" alt="">MFAIZZ <b>PLATE</b></a>
-  <div class="links"><a href="#stok">Stok</a><a href="#servis">Servis</a><a href="#cara">Cara beli</a><a class="tel" href="tel:+601175757575"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>011-7575 7575</a></div>
+  <div class="links"><a href="#stok">Stok</a><a href="#servis">Servis</a><a href="#cara">Cara beli</a><a href="#tentang">Tentang kami</a><a class="tel" href="tel:+601175757575"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>011-7575 7575</a></div>
+  <a class="mlink" href="#tentang">Tentang kami</a>
   <a class="btn w" data-wa href="https://wa.me/601175757575"><svg class="wa-ic" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.46 9.48-9.46 2.53 0 4.91.99 6.7 2.78a9.4 9.4 0 0 1 2.77 6.69c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.32 11.32 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2.01.52 3.97 1.52 5.69L.55 23.37l5.79-1.52a11.36 11.36 0 0 0 5.69 1.45h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></svg>WhatsApp</a>
 </div></nav>
 
@@ -210,6 +213,63 @@ nav .btn{min-height:42px;padding:0 16px 0 13px;gap:7px;box-shadow:0 0 0 0 rgba(3
 </div></section>
 
 <style>
+#tentang{position:relative;padding:72px 0;background:#000 url(bg-tentang.jpg) center top/cover no-repeat;border-block:1px solid var(--line);isolation:isolate}
+#tentang::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,8,10,.15) 0%,rgba(8,8,10,.35) 30%,rgba(8,8,10,.6) 60%,rgba(8,8,10,.9) 100%)}
+#tentang h2{text-shadow:0 2px 16px rgba(0,0,0,.7)}
+.ab-lead{font-size:clamp(17px,1.9vw,21px);color:#f1eee6;margin:14px 0 34px;max-width:58ch;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.ab-lead b{color:var(--gold)}
+.ab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.glass{padding:16px !important;background:rgba(12,12,14,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:18px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.glass h3{font-size:21px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.glass h3 svg{color:var(--gold)}
+.mapimg{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.mapimg img{display:block;width:100%;aspect-ratio:920/630;object-fit:cover}
+.mapimg .pin{position:absolute;left:45.8%;top:34%;width:34px;height:34px;transform:translate(-50%,-92%);color:#e53935;filter:drop-shadow(0 4px 6px rgba(0,0,0,.45))}
+.mapimg .pin::after{content:"";position:absolute;left:50%;bottom:-6px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:rgba(229,57,53,.45);animation:ping 1.8s ease-out infinite;z-index:-1}
+@keyframes ping{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+.maprow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.maprow b{display:block;font-size:17px}.maprow small{color:var(--mute)}
+.ssmf{display:block;margin:6px 4px 4px;padding:9px;background:linear-gradient(135deg,#f9e27a,#c99a16 40%,#f6d35a 60%,#a87a0c);border-radius:6px;box-shadow:0 12px 26px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.4);transform:rotate(-1.5deg);transition:transform .25s}
+.ssmf:hover{transform:rotate(0) scale(1.02)}
+.ssmf span{display:block;padding:7px;background:#fbfaf6;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.ssmf img{display:block;width:100%}
+.ssmcap{margin:14px 0 0;color:#e9e6dc;font-size:14px;line-height:1.45}
+.ssmcap b{color:var(--gold)}
+.soc{display:block;text-decoration:none;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#fff;transition:transform .2s,box-shadow .2s}
+.soc:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(246,196,22,.25)}
+.soc img{display:block;width:100%}
+.socg{display:grid;grid-template-columns:1fr 1fr;gap:12px}.soc img{aspect-ratio:4/5;object-fit:cover;object-position:center top}.soc-cap{white-space:nowrap}.soc-cap{padding:9px 10px!important;font-size:14px!important}
+.soc-cap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:#111;color:#fff;font:600 15px Barlow,sans-serif}
+.soc-cap span{display:flex;align-items:center;gap:8px}
+.soc-cap em{font-style:normal;color:var(--gold)}
+@media(max-width:1000px){.ab{grid-template-columns:repeat(2,minmax(0,1fr))}.ab>.glass:first-child{grid-column:1/-1}}
+@media(max-width:640px){.ab{grid-template-columns:minmax(0,1fr)}.ab>.glass:first-child{grid-column:auto}#tentang{padding:56px 0}.ssmf{max-width:240px;margin:6px auto 4px}.ssmcap{text-align:center}.mapimg img{aspect-ratio:16/9}}
+</style>
+<section id="tentang"><div class="wrap">
+  <h2>Tentang kami</h2>
+  <p class="ab-lead"><b>MFAIZZ PLATE</b> adalah sebuah syarikat yang menyediakan perkhidmatan menjual dan membeli nombor plat pendaftaran kenderaan. Lokasi HQ MFAIZZ PLATE beralamat di Jerteh, Terengganu. Perkhidmatan yang kami tawarkan merangkumi semua kawasan di seluruh Malaysia.</p>
+  <div class="ab">
+    <div class="glass">
+      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Lokasi kami</h3>
+      <a class="mapimg" id="mapLink2" href="https://www.google.com/maps/search/?api=1&amp;query=Kampung+Gerai+Muda%2C+22000+Jerteh%2C+Terengganu" target="_blank" rel="noopener" aria-label="Buka lokasi di Google Maps">
+        <img src="garaj.jpg" alt="Garaj MFAIZZ PLATE di Jerteh, Terengganu" loading="lazy">
+      </a>
+      <div class="maprow"><span><b>Jerteh, Terengganu</b><small>Kampung Gerai Muda, 22000 Jerteh</small></span><a class="btn g" id="mapLink" href="https://www.google.com/maps/search/?api=1&amp;query=Kampung+Gerai+Muda%2C+22000+Jerteh%2C+Terengganu" target="_blank" rel="noopener">Buka Google Maps</a></div>
+    </div>
+    <div class="glass">
+      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/></svg>Berdaftar dengan SSM</h3>
+      <a class="ssmf" href="ssm.jpg" target="_blank" rel="noopener" aria-label="Lihat sijil SSM penuh"><span><img src="ssm.jpg" alt="Sijil pendaftaran SSM MFAIZZ PLATE SERVICES" loading="lazy"></span></a>
+      <p class="ssmcap"><b>MFAIZZ PLATE SERVICES</b><br>202503117498 (KT0590740-D)</p>
+    </div>
+    <div class="glass">
+      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12a8 8 0 0 1 16 0v6a2 2 0 0 1-2 2h-1v-6h3M4 18a2 2 0 0 0 2 2h1v-6H4"/></svg>Media sosial rasmi</h3>
+      <div class="socg"><a class="soc" href="https://www.tiktok.com/@mfaizzplate" target="_blank" rel="noopener"><img src="tiktok.jpg" alt="Profil TikTok MFAIZZ PLATE @mfaizzplate" loading="lazy"><div class="soc-cap"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.8 5.8 0 0 0-.8-.1 5.8 5.8 0 1 0 5.8 5.8V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.3-1.6z"/></svg>TikTok</span><em>→</em></div></a>
+      <a class="soc" href="https://www.facebook.com/kale.cat.9/" target="_blank" rel="noopener"><img src="facebook.jpg" alt="Profil Facebook Muhammad Faizz" loading="lazy"><div class="soc-cap"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="#1877f2" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Facebook</span><em>→</em></div></a></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
 #hubungi{background:var(--gold);color:#111;padding:64px 0}
 #hubungi .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
 #hubungi h2{font-size:clamp(34px,5vw,54px)}
@@ -233,6 +293,7 @@ const rm = n => 'RM' + n.toLocaleString('en-MY');
 const $ = id => document.getElementById(id);
 document.querySelectorAll('[data-wa]').forEach(a => a.href = wa('Salam Faizz, saya nak tanya pasal nombor plate (dari mfaizzplate.com).'));
 $('yr').textContent = new Date().getFullYear();
+
 
 // Kategori Nama: plat yang dibaca sebagai nama (tambah di sini)
 const NAMA = ['QF412','QF4155','QF4124','NEN4444','NEN4'];
