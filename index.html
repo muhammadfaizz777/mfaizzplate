@@ -360,7 +360,7 @@ $('grid').innerHTML = '<div class="empty">Memuatkan stok…</div>';
 fetch('stok.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
   items = d.items.map((i, n) => ({...i, n}));
   $('upd').textContent = 'Stok dikemas kini ' + d.at;
-  const latest = items.filter(i => i.j !== 'kereta').slice(-10).reverse();
+  const latest = items.filter(i => !['DEE 1','CBD 1','FA 1222','FF 4122'].includes(i.p)).slice(-10).reverse();
   if (latest.length) {
     const wide = matchMedia('(min-width:900px)').matches;
     const POS = wide
