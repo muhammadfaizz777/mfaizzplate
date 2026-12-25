@@ -31,6 +31,8 @@ for r in data["rows"]:
     model = re.sub(r"(?i)^motor buruk$", "Motor lama", model)
     if mp:
         jenis = "motor"
+    elif d.strip().lower().startswith("pada kereta"):
+        jenis = "kereta"
     elif d.strip().upper() == "VOC":
         jenis = "voc"
     else:

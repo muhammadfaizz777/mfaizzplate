@@ -307,7 +307,7 @@ const FILTERS = [
   ['kl', 'Klasik', i => (i.p.match(/[A-Z]/gi) || []).length <= 2],
   ['nm', 'Nama', i => NAMA.includes(i.p.toUpperCase().replace(/\s+/g, ''))],
 ];
-const JENIS = {slip: 'Unregistered plate', voc: 'VOC', motor: 'Siap motor'};
+const JENIS = {slip: 'Unregistered plate', voc: 'VOC', motor: 'Siap motor', kereta: 'Pada kereta'};
 let items = [], f = 'all', shown = 48, sortBy = 'num';
 
 $('chips').innerHTML = FILTERS.map(([k, l]) => `<button type="button" data-f="${k}" aria-pressed="${k === f}">${l}</button>`).join('');
@@ -360,7 +360,7 @@ $('grid').innerHTML = '<div class="empty">Memuatkan stok…</div>';
 fetch('stok.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
   items = d.items.map((i, n) => ({...i, n}));
   $('upd').textContent = 'Stok dikemas kini ' + d.at;
-  const latest = items.slice(-10).reverse();
+  const latest = items.filter(i => i.j !== 'kereta').slice(-10).reverse();
   if (latest.length) {
     const wide = matchMedia('(min-width:900px)').matches;
     const POS = wide
